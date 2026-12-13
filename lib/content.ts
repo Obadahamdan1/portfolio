@@ -23,8 +23,8 @@ export const NAV_LINKS = [
 
 export const ABOUT = {
   bio: [
-    "I'm an AI Engineer intern at NourNet, where I build SOC agents that autonomously investigate security tickets. My work spans LLM orchestration, model fine-tuning, and wiring agents to real tools via MCP.",
-    "In my free time, you'll find me watching movies , hanging out with friends, gaming, or obsessing over the latest hardware drop. Oh, and trying to keep up with AI, which somehow keeps getting more interesting every week.",
+    "I'm an AI Engineer focused on LLM orchestration, model fine-tuning, and wiring agents to real tools via MCP. Previously, I interned at NourNet, where I built SOC agents that autonomously investigate security tickets.",
+    "In my free time, you'll find me watching movies, hanging out with friends, gaming, or obsessing over the latest hardware drop. Oh, and trying to keep up with AI, which somehow keeps getting more interesting every week.",
   ],
   technologies: [
     "Python",
@@ -53,7 +53,7 @@ export const EXPERIENCE: Job[] = [
   {
     company: "NourNet",
     role: "AI Engineer",
-    period: "April 2026 — Present",
+    period: "April 2026 — June 2026",
     bullets: [
       "Built an AI-powered SOC system that connects Jira and Splunk via MCP — agents investigate security tickets and generate structured verdicts automatically, cutting out the manual work.",
       "Fine-tuned Gemma-4-2B on 25k+ historical SOC tickets using Vertex AI and LoRA to transition toward on-premise execution, eliminating API latency, recurring costs, and third-party data risks.",

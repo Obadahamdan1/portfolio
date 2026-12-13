@@ -36,7 +36,7 @@ export default function About() {
         <Reveal className="order-2 lg:order-1">
           {/* work bio */}
           <p className="text-lg leading-relaxed text-muted">
-            {emphasize(ABOUT.bio[0], ["AI Engineer intern", "NourNet"])}
+            {emphasize(ABOUT.bio[0], ["AI Engineer", "NourNet"])}
           </p>
 
           {/* tech list */}
